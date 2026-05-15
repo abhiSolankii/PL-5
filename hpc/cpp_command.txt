@@ -1,0 +1,5 @@
+g++ -fopenmp -o program program.cpp
+./program
+
+nvcc -o program 6_vector_add.cpp
+./program
